@@ -2,7 +2,7 @@
 
 Бесплатный VPN для Android, Windows и Linux, который сам находит рабочие серверы и способы обойти блокировки.
 
-Сайт: **[Varvara VPN — varvaravpn.com](https://varvaravpn.com/)** — скачать, новости, статьи.
+Сайт: **[Varvara VPN — varvaravpn.com](https://varvaravpn.com/)**
 
 Варвара — клиент Cloudflare WARP с AmneziaWG: сама подбирает адрес и параметры, чтобы соединение проходило через блокировки.
 
